@@ -75,15 +75,8 @@ This project reflects a deliberate bridge between two skill sets: understanding 
 🔗(https://www.linkedin.com/in/stephen-kimani-cpa-k-5240ab233?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 📧 stephenkimaniirungu6542@gmail.com
 
----
-
-## 📸 Screenshots
-
-*(Add screenshots here: login page, dashboard, product list, reports view)*
-
 ```
-[ screenshot placeholder ]
-[ screenshot placeholder ]
+
 ```
 
 ---
