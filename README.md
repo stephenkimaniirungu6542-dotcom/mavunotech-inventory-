@@ -65,13 +65,15 @@ A few real problems solved during development, beyond basic CRUD:
 
 ## 👤 About the Developer
 
-Built by **Stephen Kimani**, a CPA(K)-qualified finance professional (background in SACCO finance, banking, and business intelligence) currently expanding into software engineering and data science — ACCA Strategic Professional and MSc Data Science & Machine Learning (Moringa School) in progress.
+**Stephen Kimani** is a CPA(K)-qualified accountant with hands-on experience in the financial services sector, spanning commercial banking-adjacent operations and SACCO back-office accounting, with strong grounding in payables processing, supplier and control account reconciliation, statutory payments, and month-end close support.
 
-This project reflects a deliberate bridge between two skill sets: understanding the real financial/operational pain inventory mismanagement causes, and being able to build the system that solves it end-to-end — schema design, backend logic, authentication, deployment, and production debugging.
+Skilled in verifying and processing payment requests and supplier obligations within set deadlines, reconciling control and supplier accounts to resolve open items, and maintaining accurate, audit-ready general ledger records for internal and external audit review. Experienced in computing and remitting statutory payments including PAYE, VAT, and Withholding Tax within deadlines, monitoring internal controls to prevent irregular or wasteful expenditure, and preparing cash flow and management reports that support treasury and leadership decisions.
 
-📫 Open to Software Engineering, Data, and Finance-Tech roles.
-🔗 [LinkedIn — add your profile link]
-📧 [Email — add your contact email]
+Proficient in SAGE, Excel (Advanced), Power BI, and SQL, with working knowledge of QuickBooks — and now extending that skill set into full-stack software engineering and data science, currently pursuing ACCA at Strategic Professional level (expected August 2027) and an MSc in Data Science and Machine Learning (Moringa School).
+
+This project reflects a deliberate bridge between two skill sets: understanding the real financial and operational pain that inventory mismanagement causes in a business, and being able to build the system that solves it end-to-end — schema design, backend logic, authentication, deployment, and production debugging..
+🔗(https://www.linkedin.com/in/stephen-kimani-cpa-k-5240ab233?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+📧 stephenkimaniirungu6542@gmail.com
 
 ---
 
